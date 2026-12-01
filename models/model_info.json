@@ -1,0 +1,99 @@
+{
+  "model": "RandomForestRegressor",
+  "target": "median_rent",
+  "target_units": "$/week",
+  "features": [
+    "hh_income",
+    "pct_flat",
+    "pct_semi",
+    "pct_unoccupied",
+    "avg_bedrooms",
+    "pct_rented",
+    "pct_social_rent",
+    "vehicles_per_dwelling",
+    "pct_degree",
+    "unemployment_rate",
+    "pct_moved_1yr",
+    "pct_public_transport",
+    "median_age",
+    "avg_household_size",
+    "dist_cbd_km",
+    "log_pop_density"
+  ],
+  "feature_ranges": {
+    "hh_income": {
+      "min": 479.0,
+      "max": 4672.0
+    },
+    "pct_flat": {
+      "min": 0.0,
+      "max": 0.8985
+    },
+    "pct_semi": {
+      "min": 0.0,
+      "max": 0.6156
+    },
+    "pct_unoccupied": {
+      "min": 0.0,
+      "max": 0.6923
+    },
+    "avg_bedrooms": {
+      "min": 1.0,
+      "max": 4.216
+    },
+    "pct_rented": {
+      "min": 0.0316,
+      "max": 1.0
+    },
+    "pct_social_rent": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "vehicles_per_dwelling": {
+      "min": 0.2,
+      "max": 2.8667
+    },
+    "pct_degree": {
+      "min": 0.0,
+      "max": 0.6003
+    },
+    "unemployment_rate": {
+      "min": 0.0,
+      "max": 63.0
+    },
+    "pct_moved_1yr": {
+      "min": 0.0655,
+      "max": 0.4932
+    },
+    "pct_public_transport": {
+      "min": 0.0,
+      "max": 0.5309
+    },
+    "median_age": {
+      "min": 22.0,
+      "max": 71.0
+    },
+    "avg_household_size": {
+      "min": 1.4,
+      "max": 5.0
+    },
+    "dist_cbd_km": {
+      "min": 0.2372,
+      "max": 2228.6398
+    },
+    "log_pop_density": {
+      "min": 0.0023,
+      "max": 8.6292
+    }
+  },
+  "training_suburbs": 611,
+  "cv_r2": 0.765,
+  "cv_mae": 35.0,
+  "library_versions": {
+    "python": "3.12.6",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "numpy": "2.4.2",
+    "pandas": "3.0.0"
+  }
+}
